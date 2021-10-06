@@ -68,7 +68,7 @@ Aktivitas pemain akan tercatat.
 
 # Technical Design
 ## Class Diagram
-![](https://firebasestorage.googleapis.com/v0/b/kuiship.appspot.com/o/Main.png?alt=media&token=bad9b997-903a-4e59-a509-f8bfd78e3b2e)
+![](https://firebasestorage.googleapis.com/v0/b/kuiship.appspot.com/o/Class%20Diagram.png?alt=media&token=4b313304-4550-4428-9a1d-0b3653c54b11)
 ## Activity Diagram
 ![](https://firebasestorage.googleapis.com/v0/b/kuiship.appspot.com/o/activity%20diagram.jpg?alt=media&token=5b295e68-66e6-4d1d-9693-290bfe4b70eb)
 # Administrative Data
