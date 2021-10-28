@@ -1,7 +1,7 @@
 # Content Version History
 | Time | Ver | Changes|
 |-------------|------------|------------------------------------|
-| 06/10/2021 | 0.0 | Intial Docs |
+| 06/10/2021 | 0.0 | Initial Docs |
 | 06/10/2021 | 0.1 | Adding Cloud Save Implementation |
 | 28/10/2021 | 0.2 | Change activity diagram                        |
 # Introduction
