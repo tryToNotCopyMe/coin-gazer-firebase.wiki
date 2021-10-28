@@ -75,7 +75,7 @@ Aktivitas pemain akan tercatat.
 ## Class Diagram
 ![](https://firebasestorage.googleapis.com/v0/b/kuiship.appspot.com/o/Class%20Diagram.png?alt=media&token=4b313304-4550-4428-9a1d-0b3653c54b11)
 ## Activity Diagram
-![](https://firebasestorage.googleapis.com/v0/b/kuiship.appspot.com/o/Untitled%20Diagram.jpg?alt=media&token=c73f5ad8-37ae-488a-a136-18620308f6cf)
+![](https://firebasestorage.googleapis.com/v0/b/kuiship.appspot.com/o/Untitled%20Diagram.jpg?alt=media&token=d71f821c-7237-4d07-9139-a2e8fe1f3682)
 # Administrative Data
 ## Cloud Storage
 | Item           | Value                      | Note                      |
