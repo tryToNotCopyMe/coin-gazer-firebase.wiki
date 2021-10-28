@@ -1,9 +1,9 @@
 # Content Version History
-| Time | Ver | Changes|
-|-------------|------------|------------------------------------|
-| 06/10/2021 | 0.0 | Initial Docs |
-| 06/10/2021 | 0.1 | Adding Cloud Save Implementation |
-| 28/10/2021 | 0.2 | Change activity diagram                        |
+| Time | Ver | Author | Changes |
+|-------------|------------|------------|------------------------------------|
+| 06/10/2021 | 0.0 | Rony | Initial Docs |
+| 06/10/2021 | 0.1 | Rony | Adding Cloud Save Implementation |
+| 28/10/2021 | 0.2 | Rony | Change activity diagram                        |
 # Introduction
 Incremental Game, juga dikenal sebagai clicker games, clicking(on PCs) or tap games(in mobile), adalah video game yang gameplaynya terdiri dari pemain yang melakukan tindakan sederhana seperti mengklik layar berulang kali. "Grinding" ini menghasilkan in-game currency yang dimana pemain dapat gunakan untuk meningkatkan rate pendapatan. Di beberapa game, bahkan aktivitas mengklik ini tidak menjadi hal penting, karena game tersebut dimainkan sendiri, termasuk saat pemain tidak ada atau tidak sedang membuka game tersebut, biasa disebut idle game.
 # Technical Overview
