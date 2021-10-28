@@ -1,4 +1,9 @@
 # Content Version History
+| Time | Ver | Changes|
+|-------------|------------|------------------------------------|
+| 06/10/2021 | 0.0 | Intial Docs |
+| 06/10/2021 | 0.1 | Adding Cloud Save Implementation |
+| 28/10/2021 | 0.2 | Change activity diagram                        |
 # Introduction
 Incremental Game, juga dikenal sebagai clicker games, clicking(on PCs) or tap games(in mobile), adalah video game yang gameplaynya terdiri dari pemain yang melakukan tindakan sederhana seperti mengklik layar berulang kali. "Grinding" ini menghasilkan in-game currency yang dimana pemain dapat gunakan untuk meningkatkan rate pendapatan. Di beberapa game, bahkan aktivitas mengklik ini tidak menjadi hal penting, karena game tersebut dimainkan sendiri, termasuk saat pemain tidak ada atau tidak sedang membuka game tersebut, biasa disebut idle game.
 # Technical Overview
@@ -70,12 +75,11 @@ Aktivitas pemain akan tercatat.
 ## Class Diagram
 ![](https://firebasestorage.googleapis.com/v0/b/kuiship.appspot.com/o/Class%20Diagram.png?alt=media&token=4b313304-4550-4428-9a1d-0b3653c54b11)
 ## Activity Diagram
-![](https://firebasestorage.googleapis.com/v0/b/kuiship.appspot.com/o/activity%20diagram.jpg?alt=media&token=5b295e68-66e6-4d1d-9693-290bfe4b70eb)
+![](https://firebasestorage.googleapis.com/v0/b/kuiship.appspot.com/o/activity%20diagram%202.0.jpg?alt=media&token=0a4e9ec1-ccc4-4f22-98ae-53f4251c21b2)
 # Administrative Data
 ## Cloud Storage
 | Item           | Value                      | Note                      |
 |----------------|----------------------------|---------------------------|
 | Username/Email | jasdyavwesawe@masjdasd.com | Firebase Account Username |
 | Password       | 2asdq7w9e6+1qwe            | Firebase Account Password |
-# Reuseable Codes
 # Other Notes
